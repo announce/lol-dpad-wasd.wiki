@@ -1,5 +1,7 @@
 
-The default WASD settings as of [Patch 25.23](https://www.leagueoflegends.com/ja-jp/news/game-updates/patch-25-23-notes/):
+## The default WASD settings 
+
+As of [Patch 25.23](https://www.leagueoflegends.com/ja-jp/news/game-updates/patch-25-23-notes/):
 
 | Name                         | Value              |
 | ---------------------------- | ------------------ |
