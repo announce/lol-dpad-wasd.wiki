@@ -37,7 +37,7 @@ Pitfall:
 
 - With the WASD keybinding enabled, we can no longer specify `[Shift]` as a modifier key by design on the LoL client; however, the manual overwrite is still effective for now via the JSON file.
 
-Use this command if you want to copy the sample WASD keybinding config:
+Use this command to copy the snapshot WASD keybinding config:
 
 ```bash
 # Ubuntu
@@ -47,7 +47,7 @@ bash ./snapshot-settings.sh outputWasdConfig | clip.exe
 bash ./snapshot-settings.sh outputWasdConfig | pbcopy
 ```
 
-Remarks in case you want to borrow the sample key configs:
+Remarks for the snapshot key configs:
 
 - Place your Control Ward in the first (top left) item slot.
 - Hold `[Space]` when you want to visualize the auto-attack range.
