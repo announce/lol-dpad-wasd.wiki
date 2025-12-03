@@ -17,7 +17,7 @@ This project provides a set of config settings as a reference for those who want
 
 Platform-agnostic:
 
-1. Optionally, sign up for [**PBE**](https://www.leagueoflegends.com/en-us/pbe/). At the time of writing, the WASD Keybinding is only available in PBE.
+1. Optionally, sign up for [**PBE**](https://www.leagueoflegends.com/en-us/pbe/).
 
 macOS:
 
