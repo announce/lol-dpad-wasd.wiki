@@ -46,8 +46,8 @@ bash ./snapshot-settings.sh outputWasdConfig | pbcopy
 
 Remarks for the snapshot key configs:
 
-- Place your Control Ward in the first (top left) item slot.
-- Hold `[Space]` when you want to visualize the auto-attack range.
+- Place your Control Ward in the fourth (bottom left) item slot.
+- Hold `[x]` when you want to visualize the auto-attack range.
   - To keep the character menu visible in-game, consider using a dedicated device, such as a foot keyboard.
 
 
