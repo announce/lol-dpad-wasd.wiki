@@ -46,23 +46,23 @@ bash ./snapshot-settings.sh outputWasdConfig | pbcopy
 
 Remarks for the snapshot key configs:
 
-- Place your Control Ward in the fourth (bottom left) item slot.
+- Place your Control Ward in the last (bottom right) item slot.
 - Hold `[x]` when you want to visualize the auto-attack range.
   - To keep the character menu visible in-game, consider using a dedicated device, such as a foot keyboard.
 
 
-## Windows: How to import the Synapse 3 settings
+## How to import the Synapse 3 settings
 
-This section only applies to Windows:
+This section only applies to **Windows**:
 
 1. Import the `snapshot/lol.synapse3` file.
 
 ![Synapse 3 \- Customize](https://raw.githubusercontent.com/announce/lol-wasd/main/snapshot/lol-synapse3.png)
 
 
-## macOS: How to import the Karabinar settings
+## How to import the Karabinar settings
 
-This section only applies to macOS:
+This section only applies to **macOS**:
 
 1. Import the `snapshot/karabiner` directory.
 1. Select **"Gaming profile - LoL"**.
